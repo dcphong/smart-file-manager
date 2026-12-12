@@ -1,0 +1,44 @@
+# === Python & uv ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# === Database & Runtime Data ===
+*.db
+*.db-wal
+*.db-shm
+data/
+
+# === Frontend (Node / Vite / Vue) ===
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+*.local
+
+# === Secrets & Environment ===
+.env
+.env.*
+!.env.example
+
+# === Logs & OS / Editor ===
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# === Personal Scratch Files ===
+notes.md
+PLAN.md
+setup_checklist.md
+
+# === Extensions ===
+.vscode*

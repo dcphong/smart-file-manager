@@ -1,0 +1,13 @@
+services:
+  smart-file-manager:
+    build: .
+    container_name: smart-file-manager
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./sample_data:/data
+      - sfm_db:/app/db
+    restart: unless-stopped
+    
+volumes:
+  sfm_db:
